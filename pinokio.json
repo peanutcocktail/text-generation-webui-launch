@@ -1,0 +1,15 @@
+{
+  "posts": [
+    "https://github.com/oobabooga/text-generation-webui"
+  ],
+  "links": [
+    {
+      "title": "Project Repository",
+      "value": "https://github.com/oobabooga/text-generation-webui"
+    },
+    {
+      "title": "Documentation",
+      "value": "https://github.com/oobabooga/text-generation-webui#readme"
+    }
+  ]
+}
