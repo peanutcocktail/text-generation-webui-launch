@@ -1,6 +1,6 @@
 # Text Generation WebUI Launcher
 
-One-click Pinokio launcher for [oobabooga/text-generation-webui](https://github.com/oobabooga/text-generation-webui). It clones the upstream repo, installs dependencies from `requirements/portable/requirements.txt` with `uv` into `app/venv`, and starts the Gradio WebUI with the REST API enabled.
+One-click Pinokio launcher for [oobabooga/text-generation-webui](https://github.com/oobabooga/text-generation-webui). It clones the upstream repo, installs dependencies from `requirements/portable/requirements.txt` with `uv` into `app/venv`, and starts the Gradio WebUI with the REST API enabled..
 
 ## How to use
 - **Install**: Run `install.js` to clone the repo and install the portable requirements into `app/venv`.
